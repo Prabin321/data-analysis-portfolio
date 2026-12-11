@@ -1,0 +1,3 @@
+group,visitors,cta_clicks,click_rate
+control (combined site),3797,119,0.0313
+test (split sites),4099,158,0.0385

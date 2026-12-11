@@ -1,0 +1,19 @@
+# GCA program datasets and workbooks are kept private (redistribution not confirmed)
+*.xlsx
+*.xlsm
+*.xls
+# ...except the standalone summary workbooks, which hold aggregated results only
+!*_summary.xlsx
+
+# Generated SQLite databases and local data for the SQL project
+*.db
+sql_user_behaviour_analysis/data/
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+
+# OS files
+.DS_Store
+*:Zone.Identifier

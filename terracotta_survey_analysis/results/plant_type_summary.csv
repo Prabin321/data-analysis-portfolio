@@ -1,0 +1,6 @@
+field,value,share
+maintenance,low-maintenance,0.7926
+maintenance,med-maintenance,0.1567
+maintenance,high-maintenance,0.0507
+safe-for-pets,safe for pets & children,0.9954
+safe-for-pets,toxic,0.0046
